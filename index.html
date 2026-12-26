@@ -1,0 +1,1608 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elora Beauty | Professional Facial & Skincare Treatments Malaysia</title>
+
+    <meta name="description" content="Discover personalised facial and skincare treatments at Elora Beauty. Explore professional beauty services and enquire about your appointment in Malaysia.">
+
+    <meta name="keywords" content="Elora Beauty, beauty salon Malaysia, facial treatments Malaysia, skincare treatments, deep cleansing facial, hydrating facial">
+
+    <meta name="author" content="Elora Beauty">
+
+    <meta name="theme-color" content="#f8f2ef">
+
+    <link rel="canonical" href="https://elorabeauty250.github.io/elora-beauty/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --cream: #faf7f4;
+            --white: #ffffff;
+            --pink: #ead8d2;
+            --rose: #b98778;
+            --dark-rose: #91685c;
+            --dark: #342b28;
+            --text: #665b56;
+            --light-text: #93847d;
+            --border: #e9dfda;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--white);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1180px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 45px;
+        }
+
+        .section-heading span {
+            color: var(--rose);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .section-heading h2 {
+            font-size: 38px;
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            color: var(--text);
+            font-size: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--rose);
+            color: var(--white);
+            padding: 14px 28px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            border: 1px solid var(--rose);
+        }
+
+        .btn:hover {
+            background: var(--dark-rose);
+            border-color: var(--dark-rose);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--dark);
+            border: 1px solid var(--rose);
+        }
+
+        .btn-outline:hover {
+            background: var(--rose);
+            color: var(--white);
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 29px;
+            letter-spacing: 2px;
+            color: var(--dark);
+        }
+
+        .logo span {
+            color: var(--rose);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .nav-links a:hover {
+            color: var(--rose);
+        }
+
+        .nav-book {
+            padding: 11px 19px;
+            background: var(--rose);
+            color: white !important;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: var(--cream);
+            padding: 55px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .hero-content {
+            padding: 20px 0;
+        }
+
+        .eyebrow {
+            color: var(--rose);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 66px);
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: var(--rose);
+        }
+
+        .hero-content p {
+            max-width: 490px;
+            color: var(--text);
+            font-size: 16px;
+            margin-bottom: 28px;
+        }
+
+        .hero-image img {
+            height: 510px;
+            object-position: center;
+        }
+
+        .hero-note {
+            font-size: 12px;
+            color: var(--light-text);
+            margin-top: 17px;
+        }
+
+        /* ABOUT */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .about-image img {
+            height: 470px;
+        }
+
+        .about-content h2 {
+            font-size: 39px;
+            margin: 15px 0 20px;
+        }
+
+        .about-content p {
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .about-highlight {
+            border-left: 3px solid var(--rose);
+            padding: 12px 18px;
+            margin-top: 24px;
+            color: var(--dark);
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+        }
+
+        /* SERVICES */
+
+        .services {
+            background: var(--cream);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+        }
+
+        .service-card img {
+            height: 230px;
+        }
+
+        .service-info {
+            padding: 24px;
+        }
+
+        .service-info h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .service-info p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .service-link {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--dark-rose);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* WHY CHOOSE US */
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            text-align: center;
+        }
+
+        .benefit {
+            padding: 25px 15px;
+        }
+
+        .benefit-number {
+            font-family: 'Playfair Display', serif;
+            color: var(--rose);
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .benefit h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .benefit p {
+            font-size: 13px;
+            color: var(--text);
+        }
+
+        /* EXPERIENCE */
+
+        .experience {
+            background: var(--pink);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .experience-image img {
+            height: 390px;
+        }
+
+        .experience-content h2 {
+            font-size: 39px;
+            margin: 15px 0;
+        }
+
+        .experience-content p {
+            color: var(--text);
+            margin-bottom: 25px;
+        }
+
+        .experience-list {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .experience-list li {
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: var(--dark);
+        }
+
+        .experience-list li::before {
+            content: "✓";
+            color: var(--dark-rose);
+            font-weight: bold;
+            margin-right: 12px;
+        }
+
+        /* TESTIMONIALS */
+
+        .testimonials {
+            background: var(--cream);
+        }
+
+        .feedback-note {
+            text-align: center;
+            color: var(--light-text);
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        .feedback-cta {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* FAQ */
+
+        .faq-list {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .faq-item {
+            padding: 22px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item h3 {
+            font-size: 19px;
+            margin-bottom: 9px;
+        }
+
+        .faq-item p {
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            background: var(--cream);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 55px;
+        }
+
+        .contact-info h2 {
+            font-size: 39px;
+            margin: 15px 0;
+        }
+
+        .contact-info p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .contact-detail {
+            margin-bottom: 22px;
+        }
+
+        .contact-detail strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .contact-detail span,
+        .contact-detail a {
+            font-size: 14px;
+            color: var(--text);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 35px;
+            border: 1px solid var(--border);
+        }
+
+        .contact-form h3 {
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .contact-form > p {
+            color: var(--text);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 17px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid var(--border);
+            background: var(--cream);
+            font-family: inherit;
+            font-size: 13px;
+            color: var(--dark);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .contact-form .btn {
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .form-disclaimer {
+            font-size: 11px;
+            color: var(--light-text);
+            margin-top: 12px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 35px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .footer-logo span {
+            color: var(--pink);
+        }
+
+        .footer-grid p {
+            color: #c4b8b2;
+            font-size: 13px;
+        }
+
+        .footer-grid h3 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            margin-bottom: 17px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+            font-size: 13px;
+            color: #c4b8b2;
+        }
+
+        .footer-links a:hover {
+            color: var(--pink);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #514541;
+            font-size: 11px;
+            color: #b9aaa4;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 850px) {
+
+            .container {
+                width: 91%;
+            }
+
+            .nav-links {
+                gap: 14px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .experience-grid {
+                gap: 30px;
+            }
+
+            .hero-image img {
+                height: 400px;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .benefit-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid {
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .navbar {
+                flex-direction: column;
+                padding: 18px 0;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 26px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            .hero {
+                padding: 35px 0;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .experience-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-image img {
+                height: 340px;
+            }
+
+            .about-image img {
+                height: 330px;
+            }
+
+            .section-heading h2,
+            .about-content h2,
+            .experience-content h2,
+            .contact-info h2 {
+                font-size: 32px;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card img {
+                height: 240px;
+            }
+
+            .benefit-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+
+            .experience-image img {
+                height: 300px;
+            }
+
+            .contact-form {
+                padding: 23px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+                ELORA <span>BEAUTY</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#contact" class="nav-book">Book Now</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">WELCOME TO ELORA BEAUTY</span>
+
+                <h1>
+                    Beauty Begins With
+                    <span>Self-Care.</span>
+                </h1>
+
+                <p>
+                    Discover personalised facial and skincare
+                    treatments designed to nourish your skin,
+                    enhance your natural beauty and give you
+                    a moment to focus on yourself.
+                </p>
+
+                <a href="#contact" class="btn">
+                    Book Your Appointment
+                </a>
+
+                <p class="hero-note">
+                    Your beauty. Your skin. Your moment.
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
+                    alt="Professional facial skincare treatment"
+                >
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section" id="about">
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1000&q=85"
+                    alt="Relaxing beauty and skincare spa environment"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="about-content">
+
+                <span class="eyebrow">ABOUT ELORA BEAUTY</span>
+
+                <h2>
+                    A Little Time for Yourself.
+                    A Beautiful Difference.
+                </h2>
+
+                <p>
+                    At Elora Beauty, we believe that beauty is
+                    more than appearance. It is about feeling
+                    confident, comfortable and taking care
+                    of yourself.
+                </p>
+
+                <p>
+                    We are dedicated to providing personalised
+                    facial and skincare experiences that
+                    address individual skin needs and beauty
+                    preferences.
+                </p>
+
+                <p>
+                    Our approach combines thoughtful
+                    consultations, suitable skincare products
+                    and customer-focused service to make every
+                    visit a comfortable experience.
+                </p>
+
+                <div class="about-highlight">
+                    "Enhancing your natural beauty through
+                    personalised care."
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="section services" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>OUR SERVICES</span>
+
+                <h2>Skincare That Cares for You</h2>
+
+                <p>
+                    Explore our facial and skincare treatments,
+                    designed around different skin types,
+                    concerns and beauty goals.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <!-- SERVICE 1 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=85"
+                        alt="Deep cleansing facial treatment"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Deep Cleansing Facial</h3>
+
+                        <p>
+                            A cleansing-focused facial designed
+                            to remove surface impurities, excess
+                            oil and everyday buildup while leaving
+                            your skin feeling fresh.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 2 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=85"
+                        alt="Hydrating skincare facial"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Hydrating Facial</h3>
+
+                        <p>
+                            A moisture-focused treatment that
+                            helps replenish hydration and
+                            maintain soft, smooth and
+                            healthy-looking skin.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 3 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
+                        alt="Brightening skincare products and treatment"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Brightening Facial</h3>
+
+                        <p>
+                            A facial designed to address dull-
+                            looking skin and support a more
+                            radiant and refreshed appearance.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 4 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1611080541599-8c6dbde6ed76?auto=format&fit=crop&w=700&q=85"
+                        alt="Premium skincare and anti-ageing treatment"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Anti-Ageing Facial</h3>
+
+                        <p>
+                            A skincare experience focused on
+                            improving the appearance of fine
+                            lines and supporting smoother-
+                            looking skin.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 5 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=85"
+                        alt="Professional skincare products for acne-prone skin"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Acne-Prone Skin Facial</h3>
+
+                        <p>
+                            A gentle skincare treatment focused
+                            on cleansing and caring for oily
+                            and acne-prone skin.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 6 -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600428853876-fb5a850b444f?auto=format&fit=crop&w=700&q=85"
+                        alt="Professional facial skincare products"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Personalised Skin Consultation</h3>
+
+                        <p>
+                            Discuss your skincare concerns and
+                            preferences to identify suitable
+                            facial treatment options for your
+                            individual needs.
+                        </p>
+
+                        <a href="#contact" class="service-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="section" id="why-us">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>WHY CHOOSE ELORA BEAUTY</span>
+
+                <h2>Care That Makes You Feel Special</h2>
+
+                <p>
+                    We believe every customer deserves
+                    attention, comfort and personalised care.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-grid">
+
+                <div class="benefit">
+
+                    <div class="benefit-number">01</div>
+
+                    <h3>Personalised Care</h3>
+
+                    <p>
+                        Treatments and recommendations
+                        tailored to individual skincare needs.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <div class="benefit-number">02</div>
+
+                    <h3>Quality Products</h3>
+
+                    <p>
+                        Carefully selected skincare products
+                        for different treatment requirements.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <div class="benefit-number">03</div>
+
+                    <h3>Customer Comfort</h3>
+
+                    <p>
+                        A welcoming and relaxing experience
+                        focused on your comfort.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <div class="benefit-number">04</div>
+
+                    <h3>Customer Focus</h3>
+
+                    <p>
+                        Friendly communication and attention
+                        to your beauty preferences.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+
+    <section class="section experience">
+
+        <div class="container experience-grid">
+
+            <div class="experience-content">
+
+                <span class="eyebrow">YOUR SKINCARE JOURNEY</span>
+
+                <h2>
+                    Your Skin Deserves
+                    Thoughtful Care.
+                </h2>
+
+                <p>
+                    Finding the right facial treatment starts
+                    with understanding your skin. At Elora
+                    Beauty, we focus on your individual
+                    preferences and skincare concerns.
+                </p>
+
+                <ul class="experience-list">
+
+                    <li>Discuss your skincare concerns.</li>
+
+                    <li>Explore suitable facial treatments.</li>
+
+                    <li>Enjoy your selected beauty treatment.</li>
+
+                    <li>Receive appropriate aftercare guidance.</li>
+
+                </ul>
+
+                <a href="#contact" class="btn btn-outline">
+                    Start Your Skincare Journey
+                </a>
+
+            </div>
+
+
+            <div class="experience-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85"
+                    alt="Relaxing spa and wellness environment"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER FEEDBACK -->
+
+    <section class="section testimonials">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>YOUR EXPERIENCE MATTERS</span>
+
+                <h2>We Value Your Feedback</h2>
+
+                <p>
+                    Your experience helps us understand
+                    your needs and continuously improve
+                    our beauty services.
+                </p>
+
+            </div>
+
+            <div class="feedback-cta">
+
+                <a href="#contact" class="btn btn-outline">
+                    Share Your Feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>FREQUENTLY ASKED QUESTIONS</span>
+
+                <h2>Good to Know</h2>
+
+                <p>
+                    Find answers to some common questions
+                    about our facial and skincare services.
+                </p>
+
+            </div>
+
+
+            <div class="faq-list">
+
+                <div class="faq-item">
+
+                    <h3>1. How do I choose the right facial treatment?</h3>
+
+                    <p>
+                        You can enquire about a personalised
+                        consultation to discuss your skin type,
+                        concerns and treatment preferences.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <h3>2. Do I need to book an appointment?</h3>
+
+                    <p>
+                        We recommend contacting us in advance
+                        to enquire about appointment availability
+                        and suitable scheduling.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <h3>3. How much do facial treatments cost?</h3>
+
+                    <p>
+                        Treatment prices depend on the selected
+                        service. Contact us for current pricing
+                        and available treatment options.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <h3>4. Can I receive a treatment if I have sensitive skin?</h3>
+
+                    <p>
+                        Please inform us about your skin
+                        sensitivities and concerns before
+                        treatment so suitable options can
+                        be discussed.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <h3>5. How can I contact Elora Beauty?</h3>
+
+                    <p>
+                        You can reach us through our official
+                        email address or submit an enquiry
+                        using the contact form below.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT AND BOOKING -->
+
+    <section class="section contact" id="contact">
+
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+
+                <span class="eyebrow">GET IN TOUCH</span>
+
+                <h2>
+                    Let's Make Time
+                    for Your Beauty.
+                </h2>
+
+                <p>
+                    Ready to give your skin the care it deserves?
+                    Contact Elora Beauty to enquire about our
+                    facial treatments and appointment availability.
+                </p>
+
+
+                <div class="contact-detail">
+
+                    <strong>EMAIL ADDRESS</strong>
+
+                    <a href="mailto:elorabeauty250@gmail.com">
+                        elorabeauty250@gmail.com
+                    </a>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <strong>LOCATION</strong>
+
+                    <span>Malaysia – Nationwide enquiries</span>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <strong>APPOINTMENTS</strong>
+
+                    <span>
+                        Contact us to enquire about
+                        available appointments.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-form">
+
+                <h3>Appointment Enquiry</h3>
+
+                <p>
+                    Complete the form below to send us
+                    your treatment enquiry.
+                </p>
+
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name *</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="service">Select a Service *</label>
+
+                        <select id="service" name="service" required>
+
+                            <option value="">Choose a treatment</option>
+
+                            <option>Deep Cleansing Facial</option>
+
+                            <option>Hydrating Facial</option>
+
+                            <option>Brightening Facial</option>
+
+                            <option>Anti-Ageing Facial</option>
+
+                            <option>Acne-Prone Skin Facial</option>
+
+                            <option>Personalised Skin Consultation</option>
+
+                            <option>General Enquiry</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="date">Preferred Appointment Date</label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Additional Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Tell us about your skincare concerns or enquiries..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn">
+                        Send Enquiry
+                    </button>
+
+                    <p class="form-disclaimer">
+                        Submitting this form will open your
+                        email application with your enquiry
+                        details prepared for sending.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <div class="footer-logo">
+                        ELORA <span>BEAUTY</span>
+                    </div>
+
+                    <p>
+                        Enhancing your natural beauty through
+                        personalised care. Discover a beauty
+                        experience designed around you.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h3>QUICK LINKS</h3>
+
+                    <ul class="footer-links">
+
+                        <li><a href="#home">Home</a></li>
+
+                        <li><a href="#about">About Us</a></li>
+
+                        <li><a href="#services">Our Services</a></li>
+
+                        <li><a href="#why-us">Why Choose Us</a></li>
+
+                        <li><a href="#contact">Contact Us</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div>
+
+                    <h3>CONTACT INFORMATION</h3>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="mailto:elorabeauty250@gmail.com">
+                                elorabeauty250@gmail.com
+                            </a>
+                        </li>
+
+                        <li>Malaysia</li>
+
+                        <li>Appointment Enquiries</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                © <span id="year"></span> Elora Beauty.
+                All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- CONTACT FORM FUNCTIONALITY -->
+
+    <script>
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        document.getElementById("bookingForm").addEventListener(
+            "submit",
+            function(event) {
+
+                event.preventDefault();
+
+                const name = document.getElementById("name").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const phone = document.getElementById("phone").value.trim();
+                const service = document.getElementById("service").value;
+                const date = document.getElementById("date").value;
+                const message = document.getElementById("message").value.trim();
+
+                const subject = encodeURIComponent(
+                    "Appointment Enquiry - Elora Beauty"
+                );
+
+                const body = encodeURIComponent(
+                    "New Appointment Enquiry\n\n" +
+                    "Name: " + name + "\n" +
+                    "Email: " + email + "\n" +
+                    "Phone: " + (phone || "Not provided") + "\n" +
+                    "Service: " + service + "\n" +
+                    "Preferred Date: " + (date || "Not specified") + "\n\n" +
+                    "Message:\n" + (message || "No additional message")
+                );
+
+                window.location.href =
+                    "mailto:elorabeauty250@gmail.com?subject=" +
+                    subject + "&body=" + body;
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>
