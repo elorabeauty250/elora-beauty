@@ -5,15 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Elora Beauty | Professional Facial & Skincare Treatments Malaysia</title>
+    <title>Elora Beauty | Beauty Salon & Skincare Services Malaysia</title>
 
-    <meta name="description" content="Discover personalised facial and skincare treatments at Elora Beauty. Explore professional beauty services and enquire about your appointment in Malaysia.">
+    <meta name="description" content="Discover Elora Beauty, your complete beauty destination in Malaysia. Explore professional hair, skincare, makeup, nail and body care services.">
 
-    <meta name="keywords" content="Elora Beauty, beauty salon Malaysia, facial treatments Malaysia, skincare treatments, deep cleansing facial, hydrating facial">
+    <meta name="keywords" content="Elora Beauty, beauty salon Malaysia, skincare services Malaysia, facial treatments, hair salon, makeup services, nail salon">
 
     <meta name="author" content="Elora Beauty">
+    <meta name="theme-color" content="#faf7f4">
 
-    <meta name="theme-color" content="#f8f2ef">
+    <meta property="og:title" content="Elora Beauty | Your Complete Beauty Destination">
+    <meta property="og:description" content="Discover personalised beauty, skincare, hair and nail services at Elora Beauty.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elorabeauty250.github.io/elora-beauty/">
 
     <link rel="canonical" href="https://elorabeauty250.github.io/elora-beauty/">
 
@@ -23,6 +27,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
+
         :root {
             --cream: #faf7f4;
             --white: #ffffff;
@@ -43,6 +48,7 @@
 
         html {
             scroll-behavior: smooth;
+            scroll-padding-top: 90px;
         }
 
         body {
@@ -55,12 +61,12 @@
         h1, h2, h3 {
             font-family: 'Playfair Display', serif;
             font-weight: 500;
-            line-height: 1.2;
+            line-height: 1.25;
         }
 
         a {
-            text-decoration: none;
             color: inherit;
+            text-decoration: none;
         }
 
         img {
@@ -70,7 +76,7 @@
         }
 
         .container {
-            width: 88%;
+            width: 90%;
             max-width: 1180px;
             margin: auto;
         }
@@ -80,17 +86,18 @@
         }
 
         .section-heading {
-            text-align: center;
-            max-width: 650px;
+            max-width: 680px;
             margin: 0 auto 45px;
+            text-align: center;
         }
 
-        .section-heading span {
+        .section-heading span,
+        .eyebrow {
             color: var(--rose);
-            text-transform: uppercase;
-            letter-spacing: 3px;
             font-size: 12px;
             font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
         }
 
         .section-heading h2 {
@@ -107,12 +114,13 @@
             display: inline-block;
             background: var(--rose);
             color: var(--white);
-            padding: 14px 28px;
+            padding: 14px 27px;
             font-size: 12px;
             font-weight: 700;
-            letter-spacing: 1.2px;
+            letter-spacing: 1px;
             text-transform: uppercase;
             border: 1px solid var(--rose);
+            cursor: pointer;
         }
 
         .btn:hover {
@@ -123,13 +131,13 @@
         .btn-outline {
             background: transparent;
             color: var(--dark);
-            border: 1px solid var(--rose);
         }
 
         .btn-outline:hover {
             background: var(--rose);
             color: var(--white);
         }
+
 
         /* HEADER */
 
@@ -143,14 +151,14 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 25px;
+            gap: 20px;
         }
 
         .logo {
             font-family: 'Playfair Display', serif;
-            font-size: 29px;
+            font-size: 28px;
             letter-spacing: 2px;
-            color: var(--dark);
+            white-space: nowrap;
         }
 
         .logo span {
@@ -160,12 +168,12 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 30px;
+            gap: 25px;
             list-style: none;
         }
 
         .nav-links a {
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 600;
             color: var(--text);
         }
@@ -174,17 +182,18 @@
             color: var(--rose);
         }
 
-        .nav-book {
-            padding: 11px 19px;
+        .nav-links .nav-book {
             background: var(--rose);
-            color: white !important;
+            color: white;
+            padding: 11px 18px;
         }
+
 
         /* HERO */
 
         .hero {
             background: var(--cream);
-            padding: 55px 0;
+            padding: 65px 0;
         }
 
         .hero-grid {
@@ -194,44 +203,33 @@
             gap: 55px;
         }
 
-        .hero-content {
-            padding: 20px 0;
-        }
-
-        .eyebrow {
-            color: var(--rose);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        .hero h1 {
-            font-size: clamp(42px, 5vw, 66px);
+        .hero-content h1 {
+            font-size: clamp(43px, 5vw, 65px);
             margin: 20px 0;
         }
 
-        .hero h1 span {
+        .hero-content h1 span {
             color: var(--rose);
         }
 
         .hero-content p {
-            max-width: 490px;
             color: var(--text);
             font-size: 16px;
             margin-bottom: 28px;
+            max-width: 500px;
         }
 
         .hero-image img {
-            height: 510px;
+            height: 500px;
             object-position: center;
         }
 
         .hero-note {
-            font-size: 12px;
             color: var(--light-text);
+            font-size: 12px;
             margin-top: 17px;
         }
+
 
         /* ABOUT */
 
@@ -260,11 +258,11 @@
         .about-highlight {
             border-left: 3px solid var(--rose);
             padding: 12px 18px;
-            margin-top: 24px;
-            color: var(--dark);
+            margin-top: 25px;
             font-family: 'Playfair Display', serif;
-            font-size: 20px;
+            font-size: 19px;
         }
+
 
         /* SERVICES */
 
@@ -274,8 +272,8 @@
 
         .service-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
         }
 
         .service-card {
@@ -284,15 +282,15 @@
         }
 
         .service-card img {
-            height: 230px;
+            height: 270px;
         }
 
         .service-info {
-            padding: 24px;
+            padding: 27px;
         }
 
         .service-info h3 {
-            font-size: 22px;
+            font-size: 25px;
             margin-bottom: 12px;
         }
 
@@ -302,20 +300,105 @@
             margin-bottom: 15px;
         }
 
+        .service-info ul {
+            list-style: none;
+            margin: 15px 0 20px;
+        }
+
+        .service-info ul li {
+            color: var(--text);
+            font-size: 13px;
+            padding: 5px 0;
+        }
+
+        .service-info ul li::before {
+            content: "✓";
+            color: var(--rose);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
         .service-link {
+            color: var(--dark-rose);
             font-size: 12px;
             font-weight: 700;
-            color: var(--dark-rose);
             letter-spacing: 1px;
             text-transform: uppercase;
         }
+
+        .service-link:hover {
+            color: var(--rose);
+        }
+
+        .featured-service {
+            border: 1px solid var(--rose);
+        }
+
+        .featured-label {
+            display: inline-block;
+            background: var(--pink);
+            color: var(--dark-rose);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 6px 12px;
+            margin-bottom: 12px;
+        }
+
+
+        /* SKINCARE FEATURE */
+
+        .skincare-feature {
+            background: var(--pink);
+        }
+
+        .skincare-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .skincare-image img {
+            height: 440px;
+        }
+
+        .skincare-content h2 {
+            font-size: 39px;
+            margin: 15px 0;
+        }
+
+        .skincare-content p {
+            color: var(--text);
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .skincare-list {
+            list-style: none;
+            margin: 20px 0 27px;
+        }
+
+        .skincare-list li {
+            margin-bottom: 11px;
+            font-size: 14px;
+        }
+
+        .skincare-list li::before {
+            content: "✓";
+            color: var(--dark-rose);
+            font-weight: bold;
+            margin-right: 12px;
+        }
+
 
         /* WHY CHOOSE US */
 
         .benefit-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 25px;
+            gap: 20px;
             text-align: center;
         }
 
@@ -325,8 +408,8 @@
 
         .benefit-number {
             font-family: 'Playfair Display', serif;
+            font-size: 35px;
             color: var(--rose);
-            font-size: 34px;
             margin-bottom: 12px;
         }
 
@@ -340,21 +423,22 @@
             color: var(--text);
         }
 
+
         /* EXPERIENCE */
 
         .experience {
-            background: var(--pink);
+            background: var(--cream);
         }
 
         .experience-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             align-items: center;
-            gap: 50px;
+            gap: 55px;
         }
 
         .experience-image img {
-            height: 390px;
+            height: 410px;
         }
 
         .experience-content h2 {
@@ -364,44 +448,22 @@
 
         .experience-content p {
             color: var(--text);
-            margin-bottom: 25px;
+            margin-bottom: 20px;
         }
 
-        .experience-list {
-            list-style: none;
-            margin-bottom: 25px;
-        }
 
-        .experience-list li {
-            margin-bottom: 12px;
-            font-size: 14px;
-            color: var(--dark);
-        }
+        /* FEEDBACK */
 
-        .experience-list li::before {
-            content: "✓";
-            color: var(--dark-rose);
-            font-weight: bold;
-            margin-right: 12px;
-        }
-
-        /* TESTIMONIALS */
-
-        .testimonials {
-            background: var(--cream);
-        }
-
-        .feedback-note {
+        .feedback {
             text-align: center;
-            color: var(--light-text);
-            font-size: 12px;
-            margin-top: 20px;
         }
 
-        .feedback-cta {
-            text-align: center;
-            margin-top: 25px;
+        .feedback p {
+            max-width: 600px;
+            margin: 15px auto 25px;
+            color: var(--text);
         }
+
 
         /* FAQ */
 
@@ -421,9 +483,10 @@
         }
 
         .faq-item p {
-            color: var(--text);
             font-size: 14px;
+            color: var(--text);
         }
+
 
         /* CONTACT */
 
@@ -449,19 +512,19 @@
         }
 
         .contact-detail {
-            margin-bottom: 22px;
+            margin-bottom: 23px;
         }
 
         .contact-detail strong {
             display: block;
-            font-size: 13px;
+            font-size: 12px;
             margin-bottom: 5px;
         }
 
         .contact-detail span,
         .contact-detail a {
-            font-size: 14px;
             color: var(--text);
+            font-size: 14px;
         }
 
         .contact-form {
@@ -511,14 +574,14 @@
 
         .contact-form .btn {
             width: 100%;
-            cursor: pointer;
         }
 
         .form-disclaimer {
-            font-size: 11px;
             color: var(--light-text);
+            font-size: 11px;
             margin-top: 12px;
         }
+
 
         /* FOOTER */
 
@@ -531,7 +594,7 @@
         .footer-grid {
             display: grid;
             grid-template-columns: 1.5fr 1fr 1fr;
-            gap: 45px;
+            gap: 40px;
             padding-bottom: 35px;
         }
 
@@ -563,8 +626,8 @@
 
         .footer-links li {
             margin-bottom: 10px;
-            font-size: 13px;
             color: #c4b8b2;
+            font-size: 13px;
         }
 
         .footer-links a:hover {
@@ -579,16 +642,17 @@
             color: #b9aaa4;
         }
 
-        /* MOBILE RESPONSIVE */
+
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 850px) {
 
             .container {
-                width: 91%;
+                width: 92%;
             }
 
             .nav-links {
-                gap: 14px;
+                gap: 13px;
             }
 
             .nav-links a {
@@ -597,26 +661,21 @@
 
             .hero-grid,
             .about-grid,
+            .skincare-grid,
             .experience-grid {
                 gap: 30px;
             }
 
             .hero-image img {
-                height: 400px;
-            }
-
-            .service-grid {
-                grid-template-columns: repeat(2, 1fr);
+                height: 390px;
             }
 
             .benefit-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .contact-grid {
-                gap: 30px;
-            }
         }
+
 
         @media (max-width: 600px) {
 
@@ -640,35 +699,33 @@
                 gap: 14px;
             }
 
-            .nav-links a {
-                font-size: 11px;
-            }
-
             .hero {
-                padding: 35px 0;
+                padding: 40px 0;
             }
 
             .hero-grid,
             .about-grid,
+            .skincare-grid,
             .experience-grid,
             .contact-grid {
                 grid-template-columns: 1fr;
             }
 
-            .hero h1 {
+            .hero-content h1 {
                 font-size: 43px;
             }
 
             .hero-image img {
-                height: 340px;
+                height: 330px;
             }
 
             .about-image img {
-                height: 330px;
+                height: 320px;
             }
 
             .section-heading h2,
             .about-content h2,
+            .skincare-content h2,
             .experience-content h2,
             .contact-info h2 {
                 font-size: 32px;
@@ -683,10 +740,11 @@
             }
 
             .benefit-grid {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: repeat(2, 1fr);
                 gap: 10px;
             }
 
+            .skincare-image img,
             .experience-image img {
                 height: 300px;
             }
@@ -699,7 +757,9 @@
                 grid-template-columns: 1fr;
                 gap: 28px;
             }
+
         }
+
     </style>
 </head>
 
@@ -731,6 +791,7 @@
     <!-- HERO SECTION -->
 
     <section class="hero" id="home">
+
         <div class="container hero-grid">
 
             <div class="hero-content">
@@ -738,49 +799,55 @@
                 <span class="eyebrow">WELCOME TO ELORA BEAUTY</span>
 
                 <h1>
-                    Beauty Begins With
-                    <span>Self-Care.</span>
+                    Your Beauty,
+                    <span>Our Passion.</span>
                 </h1>
 
                 <p>
-                    Discover personalised facial and skincare
-                    treatments designed to nourish your skin,
-                    enhance your natural beauty and give you
-                    a moment to focus on yourself.
+                    Discover a complete beauty experience at Elora Beauty.
+                    From professional hair and skincare treatments to
+                    makeup, nail care and relaxation, we're here to help
+                    you look and feel your best.
                 </p>
 
-                <a href="#contact" class="btn">
-                    Book Your Appointment
+                <a href="#services" class="btn">
+                    Explore Our Services
                 </a>
 
                 <p class="hero-note">
-                    Your beauty. Your skin. Your moment.
+                    Your Beauty. Your Confidence. Your Moment.
                 </p>
 
             </div>
 
             <div class="hero-image">
+
                 <img
                     src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
-                    alt="Professional facial skincare treatment"
+                    alt="Professional facial treatment at Elora Beauty"
                 >
+
             </div>
 
         </div>
+
     </section>
 
 
     <!-- ABOUT SECTION -->
 
     <section class="section" id="about">
+
         <div class="container about-grid">
 
             <div class="about-image">
+
                 <img
                     src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1000&q=85"
-                    alt="Relaxing beauty and skincare spa environment"
+                    alt="Elegant beauty and wellness salon"
                     loading="lazy"
                 >
+
             </div>
 
             <div class="about-content">
@@ -788,29 +855,27 @@
                 <span class="eyebrow">ABOUT ELORA BEAUTY</span>
 
                 <h2>
-                    A Little Time for Yourself.
-                    A Beautiful Difference.
+                    Your Complete Beauty Destination.
                 </h2>
 
                 <p>
                     At Elora Beauty, we believe that beauty is
-                    more than appearance. It is about feeling
-                    confident, comfortable and taking care
-                    of yourself.
+                    more than appearance. It is about confidence,
+                    self-care and feeling comfortable in your
+                    own skin.
                 </p>
 
                 <p>
-                    We are dedicated to providing personalised
-                    facial and skincare experiences that
-                    address individual skin needs and beauty
-                    preferences.
+                    We bring together a range of beauty and
+                    personal care services, including hair
+                    styling, skincare, makeup, nail care and
+                    relaxation treatments.
                 </p>
 
                 <p>
-                    Our approach combines thoughtful
-                    consultations, suitable skincare products
-                    and customer-focused service to make every
-                    visit a comfortable experience.
+                    Our focus is on personalised experiences,
+                    quality service and understanding the
+                    individual needs of every customer.
                 </p>
 
                 <div class="about-highlight">
@@ -821,10 +886,11 @@
             </div>
 
         </div>
+
     </section>
 
 
-    <!-- SERVICES SECTION -->
+    <!-- ALL FIVE SERVICE CATEGORIES -->
 
     <section class="section services" id="services">
 
@@ -834,12 +900,12 @@
 
                 <span>OUR SERVICES</span>
 
-                <h2>Skincare That Cares for You</h2>
+                <h2>Everything You Need to Feel Beautiful</h2>
 
                 <p>
-                    Explore our facial and skincare treatments,
-                    designed around different skin types,
-                    concerns and beauty goals.
+                    Discover our complete range of beauty services,
+                    thoughtfully designed to complement your beauty,
+                    personal care and relaxation needs.
                 </p>
 
             </div>
@@ -847,26 +913,33 @@
 
             <div class="service-grid">
 
-                <!-- SERVICE 1 -->
+
+                <!-- HAIR SERVICES -->
 
                 <div class="service-card">
 
                     <img
-                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=85"
-                        alt="Deep cleansing facial treatment"
+                        src="https://images.unsplash.com/photo-1560869713-da86a9ecf4a0?auto=format&fit=crop&w=900&q=85"
+                        alt="Professional hair styling"
                         loading="lazy"
                     >
 
                     <div class="service-info">
 
-                        <h3>Deep Cleansing Facial</h3>
+                        <h3>Hair Services</h3>
 
                         <p>
-                            A cleansing-focused facial designed
-                            to remove surface impurities, excess
-                            oil and everyday buildup while leaving
-                            your skin feeling fresh.
+                            Professional hair care and styling
+                            services to complement your individual
+                            style and preferences.
                         </p>
+
+                        <ul>
+                            <li>Haircut and Styling</li>
+                            <li>Hair Colouring and Highlights</li>
+                            <li>Hair Treatments</li>
+                            <li>Hair Washing and Blow-Drying</li>
+                        </ul>
 
                         <a href="#contact" class="service-link">
                             Enquire Now →
@@ -877,26 +950,71 @@
                 </div>
 
 
-                <!-- SERVICE 2 -->
+                <!-- SKINCARE SERVICES -->
 
-                <div class="service-card">
+                <div class="service-card featured-service">
 
                     <img
-                        src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=85"
-                        alt="Hydrating skincare facial"
+                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85"
+                        alt="Professional facial skincare treatment"
                         loading="lazy"
                     >
 
                     <div class="service-info">
 
-                        <h3>Hydrating Facial</h3>
+                        <span class="featured-label">
+                            OUR PRIMARY SERVICE
+                        </span>
+
+                        <h3>Skincare Services</h3>
 
                         <p>
-                            A moisture-focused treatment that
-                            helps replenish hydration and
-                            maintain soft, smooth and
-                            healthy-looking skin.
+                            Personalised skincare experiences
+                            designed to care for different skin
+                            types and individual concerns.
                         </p>
+
+                        <ul>
+                            <li>Facial Treatments</li>
+                            <li>Acne-Care Facials</li>
+                            <li>Skin Rejuvenation</li>
+                            <li>Personalised Skincare Consultation</li>
+                        </ul>
+
+                        <a href="#skincare" class="service-link">
+                            Explore Skincare →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BEAUTY SERVICES -->
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=85"
+                        alt="Professional makeup and beauty service"
+                        loading="lazy"
+                    >
+
+                    <div class="service-info">
+
+                        <h3>Beauty Services</h3>
+
+                        <p>
+                            Beauty services designed to enhance
+                            your appearance for everyday occasions
+                            and special events.
+                        </p>
+
+                        <ul>
+                            <li>Makeup Services</li>
+                            <li>Bridal Makeup</li>
+                            <li>Eyebrow Shaping</li>
+                        </ul>
 
                         <a href="#contact" class="service-link">
                             Enquire Now →
@@ -907,25 +1025,30 @@
                 </div>
 
 
-                <!-- SERVICE 3 -->
+                <!-- RELAXATION AND BODY CARE -->
 
                 <div class="service-card">
 
                     <img
-                        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85"
-                        alt="Brightening skincare products and treatment"
+                        src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85"
+                        alt="Relaxing spa and body care treatment"
                         loading="lazy"
                     >
 
                     <div class="service-info">
 
-                        <h3>Brightening Facial</h3>
+                        <h3>Relaxation & Body Care</h3>
 
                         <p>
-                            A facial designed to address dull-
-                            looking skin and support a more
-                            radiant and refreshed appearance.
+                            Relaxing experiences focused on
+                            personal care, comfort and wellness.
                         </p>
+
+                        <ul>
+                            <li>Relaxing Massage</li>
+                            <li>Body Treatments</li>
+                            <li>Hand and Foot Spa</li>
+                        </ul>
 
                         <a href="#contact" class="service-link">
                             Enquire Now →
@@ -936,26 +1059,32 @@
                 </div>
 
 
-                <!-- SERVICE 4 -->
+                <!-- NAIL SERVICES -->
 
                 <div class="service-card">
 
                     <img
-                        src="https://images.unsplash.com/photo-1611080541599-8c6dbde6ed76?auto=format&fit=crop&w=700&q=85"
-                        alt="Premium skincare and anti-ageing treatment"
+                        src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85"
+                        alt="Professional manicure and nail art"
                         loading="lazy"
                     >
 
                     <div class="service-info">
 
-                        <h3>Anti-Ageing Facial</h3>
+                        <h3>Nail Services</h3>
 
                         <p>
-                            A skincare experience focused on
-                            improving the appearance of fine
-                            lines and supporting smoother-
-                            looking skin.
+                            Professional nail grooming and
+                            beautification for beautifully
+                            maintained hands and feet.
                         </p>
+
+                        <ul>
+                            <li>Manicure</li>
+                            <li>Pedicure</li>
+                            <li>Nail Art</li>
+                            <li>Nail Extensions</li>
+                        </ul>
 
                         <a href="#contact" class="service-link">
                             Enquire Now →
@@ -966,63 +1095,61 @@
                 </div>
 
 
-                <!-- SERVICE 5 -->
+            </div>
 
-                <div class="service-card">
+        </div>
 
-                    <img
-                        src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=85"
-                        alt="Professional skincare products for acne-prone skin"
-                        loading="lazy"
-                    >
-
-                    <div class="service-info">
-
-                        <h3>Acne-Prone Skin Facial</h3>
-
-                        <p>
-                            A gentle skincare treatment focused
-                            on cleansing and caring for oily
-                            and acne-prone skin.
-                        </p>
-
-                        <a href="#contact" class="service-link">
-                            Enquire Now →
-                        </a>
-
-                    </div>
-
-                </div>
+    </section>
 
 
-                <!-- SERVICE 6 -->
+    <!-- FEATURED SKINCARE SECTION -->
 
-                <div class="service-card">
+    <section class="section skincare-feature" id="skincare">
 
-                    <img
-                        src="https://images.unsplash.com/photo-1600428853876-fb5a850b444f?auto=format&fit=crop&w=700&q=85"
-                        alt="Professional facial skincare products"
-                        loading="lazy"
-                    >
+        <div class="container skincare-grid">
 
-                    <div class="service-info">
+            <div class="skincare-image">
 
-                        <h3>Personalised Skin Consultation</h3>
+                <img
+                    src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=85"
+                    alt="Relaxing professional skincare facial treatment"
+                    loading="lazy"
+                >
 
-                        <p>
-                            Discuss your skincare concerns and
-                            preferences to identify suitable
-                            facial treatment options for your
-                            individual needs.
-                        </p>
+            </div>
 
-                        <a href="#contact" class="service-link">
-                            Enquire Now →
-                        </a>
+            <div class="skincare-content">
 
-                    </div>
+                <span class="eyebrow">FEATURED SERVICES</span>
 
-                </div>
+                <h2>
+                    Give Your Skin the Care It Deserves.
+                </h2>
+
+                <p>
+                    Every skin type is different. Our skincare
+                    services focus on understanding individual
+                    skin concerns and exploring suitable
+                    treatment options.
+                </p>
+
+                <ul class="skincare-list">
+
+                    <li>Deep cleansing and hydration facials.</li>
+
+                    <li>Facial treatments for acne-prone skin.</li>
+
+                    <li>Skin rejuvenation treatments.</li>
+
+                    <li>Personalised skincare consultations.</li>
+
+                    <li>Suitable skincare recommendations.</li>
+
+                </ul>
+
+                <a href="#contact" class="btn">
+                    Enquire About Skincare
+                </a>
 
             </div>
 
@@ -1057,11 +1184,11 @@
 
                     <div class="benefit-number">01</div>
 
-                    <h3>Personalised Care</h3>
+                    <h3>Complete Beauty Care</h3>
 
                     <p>
-                        Treatments and recommendations
-                        tailored to individual skincare needs.
+                        A variety of beauty services
+                        under one destination.
                     </p>
 
                 </div>
@@ -1071,11 +1198,11 @@
 
                     <div class="benefit-number">02</div>
 
-                    <h3>Quality Products</h3>
+                    <h3>Personalised Services</h3>
 
                     <p>
-                        Carefully selected skincare products
-                        for different treatment requirements.
+                        Recommendations based on
+                        individual customer needs.
                     </p>
 
                 </div>
@@ -1085,11 +1212,11 @@
 
                     <div class="benefit-number">03</div>
 
-                    <h3>Customer Comfort</h3>
+                    <h3>Quality Products</h3>
 
                     <p>
-                        A welcoming and relaxing experience
-                        focused on your comfort.
+                        Carefully selected products
+                        for different beauty services.
                     </p>
 
                 </div>
@@ -1099,11 +1226,11 @@
 
                     <div class="benefit-number">04</div>
 
-                    <h3>Customer Focus</h3>
+                    <h3>Customer Comfort</h3>
 
                     <p>
-                        Friendly communication and attention
-                        to your beauty preferences.
+                        A welcoming and relaxing
+                        customer experience.
                     </p>
 
                 </div>
@@ -1115,7 +1242,7 @@
     </section>
 
 
-    <!-- EXPERIENCE SECTION -->
+    <!-- BEAUTY EXPERIENCE -->
 
     <section class="section experience">
 
@@ -1123,34 +1250,28 @@
 
             <div class="experience-content">
 
-                <span class="eyebrow">YOUR SKINCARE JOURNEY</span>
+                <span class="eyebrow">YOUR BEAUTY JOURNEY</span>
 
                 <h2>
-                    Your Skin Deserves
-                    Thoughtful Care.
+                    A Little Time for Yourself.
+                    A Beautiful Difference.
                 </h2>
 
                 <p>
-                    Finding the right facial treatment starts
-                    with understanding your skin. At Elora
-                    Beauty, we focus on your individual
-                    preferences and skincare concerns.
+                    Whether you are looking for a fresh hairstyle,
+                    personalised skincare, special occasion
+                    makeup or a relaxing beauty experience,
+                    Elora Beauty is here to help.
                 </p>
 
-                <ul class="experience-list">
-
-                    <li>Discuss your skincare concerns.</li>
-
-                    <li>Explore suitable facial treatments.</li>
-
-                    <li>Enjoy your selected beauty treatment.</li>
-
-                    <li>Receive appropriate aftercare guidance.</li>
-
-                </ul>
+                <p>
+                    Discover services that complement your
+                    individual preferences and make time
+                    for yourself.
+                </p>
 
                 <a href="#contact" class="btn btn-outline">
-                    Start Your Skincare Journey
+                    Get in Touch
                 </a>
 
             </div>
@@ -1160,7 +1281,7 @@
 
                 <img
                     src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85"
-                    alt="Relaxing spa and wellness environment"
+                    alt="Elegant beauty spa relaxation environment"
                     loading="lazy"
                 >
 
@@ -1173,7 +1294,7 @@
 
     <!-- CUSTOMER FEEDBACK -->
 
-    <section class="section testimonials">
+    <section class="section feedback">
 
         <div class="container">
 
@@ -1184,27 +1305,23 @@
                 <h2>We Value Your Feedback</h2>
 
                 <p>
-                    Your experience helps us understand
-                    your needs and continuously improve
+                    Your feedback helps us understand your
+                    expectations and continuously improve
                     our beauty services.
                 </p>
 
             </div>
 
-            <div class="feedback-cta">
-
-                <a href="#contact" class="btn btn-outline">
-                    Share Your Feedback
-                </a>
-
-            </div>
+            <a href="#contact" class="btn btn-outline">
+                Share Your Feedback
+            </a>
 
         </div>
 
     </section>
 
 
-    <!-- FAQ SECTION -->
+    <!-- FAQ -->
 
     <section class="section">
 
@@ -1217,8 +1334,8 @@
                 <h2>Good to Know</h2>
 
                 <p>
-                    Find answers to some common questions
-                    about our facial and skincare services.
+                    Find answers to common questions
+                    about Elora Beauty and our services.
                 </p>
 
             </div>
@@ -1226,14 +1343,15 @@
 
             <div class="faq-list">
 
+
                 <div class="faq-item">
 
-                    <h3>1. How do I choose the right facial treatment?</h3>
+                    <h3>1. What services does Elora Beauty offer?</h3>
 
                     <p>
-                        You can enquire about a personalised
-                        consultation to discuss your skin type,
-                        concerns and treatment preferences.
+                        We offer hair services, skincare services,
+                        makeup and beauty services, relaxation
+                        and body care, and nail services.
                     </p>
 
                 </div>
@@ -1241,7 +1359,21 @@
 
                 <div class="faq-item">
 
-                    <h3>2. Do I need to book an appointment?</h3>
+                    <h3>2. What skincare services are available?</h3>
+
+                    <p>
+                        Our skincare category includes facial
+                        treatments, acne-care facials, skin
+                        rejuvenation and personalised
+                        skincare consultations.
+                    </p>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <h3>3. Do I need to book an appointment?</h3>
 
                     <p>
                         We recommend contacting us in advance
@@ -1254,12 +1386,12 @@
 
                 <div class="faq-item">
 
-                    <h3>3. How much do facial treatments cost?</h3>
+                    <h3>4. How can I find out about service prices?</h3>
 
                     <p>
-                        Treatment prices depend on the selected
-                        service. Contact us for current pricing
-                        and available treatment options.
+                        Contact Elora Beauty for current
+                        treatment prices, service details
+                        and available packages.
                     </p>
 
                 </div>
@@ -1267,13 +1399,12 @@
 
                 <div class="faq-item">
 
-                    <h3>4. Can I receive a treatment if I have sensitive skin?</h3>
+                    <h3>5. Can I enquire about more than one service?</h3>
 
                     <p>
-                        Please inform us about your skin
-                        sensitivities and concerns before
-                        treatment so suitable options can
-                        be discussed.
+                        Yes. You can contact us to enquire
+                        about multiple beauty services and
+                        discuss your requirements.
                     </p>
 
                 </div>
@@ -1281,12 +1412,12 @@
 
                 <div class="faq-item">
 
-                    <h3>5. How can I contact Elora Beauty?</h3>
+                    <h3>6. How can I contact Elora Beauty?</h3>
 
                     <p>
                         You can reach us through our official
                         email address or submit an enquiry
-                        using the contact form below.
+                        through the contact form.
                     </p>
 
                 </div>
@@ -1298,11 +1429,14 @@
     </section>
 
 
-    <!-- CONTACT AND BOOKING -->
+    <!-- CONTACT AND APPOINTMENT -->
 
     <section class="section contact" id="contact">
 
         <div class="container contact-grid">
+
+
+            <!-- CONTACT INFORMATION -->
 
             <div class="contact-info">
 
@@ -1314,9 +1448,10 @@
                 </h2>
 
                 <p>
-                    Ready to give your skin the care it deserves?
-                    Contact Elora Beauty to enquire about our
-                    facial treatments and appointment availability.
+                    Ready to explore our beauty services?
+                    Contact Elora Beauty to enquire about
+                    treatments, service details and
+                    appointment availability.
                 </p>
 
 
@@ -1346,7 +1481,7 @@
 
                     <span>
                         Contact us to enquire about
-                        available appointments.
+                        available appointment times.
                     </span>
 
                 </div>
@@ -1354,13 +1489,15 @@
             </div>
 
 
+            <!-- BOOKING FORM -->
+
             <div class="contact-form">
 
                 <h3>Appointment Enquiry</h3>
 
                 <p>
                     Complete the form below to send us
-                    your treatment enquiry.
+                    your service enquiry.
                 </p>
 
 
@@ -1416,21 +1553,40 @@
 
                         <select id="service" name="service" required>
 
-                            <option value="">Choose a treatment</option>
+                            <option value="">Choose a service</option>
 
-                            <option>Deep Cleansing Facial</option>
+                            <optgroup label="Hair Services">
+                                <option>Haircut and Styling</option>
+                                <option>Hair Colouring and Highlights</option>
+                                <option>Hair Treatments</option>
+                                <option>Hair Washing and Blow-Drying</option>
+                            </optgroup>
 
-                            <option>Hydrating Facial</option>
+                            <optgroup label="Skincare Services">
+                                <option>Facial Treatments</option>
+                                <option>Acne-Care Facials</option>
+                                <option>Skin Rejuvenation</option>
+                                <option>Personalised Skincare Consultation</option>
+                            </optgroup>
 
-                            <option>Brightening Facial</option>
+                            <optgroup label="Beauty Services">
+                                <option>Makeup Services</option>
+                                <option>Bridal Makeup</option>
+                                <option>Eyebrow Shaping</option>
+                            </optgroup>
 
-                            <option>Anti-Ageing Facial</option>
+                            <optgroup label="Relaxation and Body Care">
+                                <option>Relaxing Massage</option>
+                                <option>Body Treatments</option>
+                                <option>Hand and Foot Spa</option>
+                            </optgroup>
 
-                            <option>Acne-Prone Skin Facial</option>
-
-                            <option>Personalised Skin Consultation</option>
-
-                            <option>General Enquiry</option>
+                            <optgroup label="Nail Services">
+                                <option>Manicure</option>
+                                <option>Pedicure</option>
+                                <option>Nail Art</option>
+                                <option>Nail Extensions</option>
+                            </optgroup>
 
                         </select>
 
@@ -1439,7 +1595,9 @@
 
                     <div class="form-group">
 
-                        <label for="date">Preferred Appointment Date</label>
+                        <label for="date">
+                            Preferred Appointment Date
+                        </label>
 
                         <input
                             type="date"
@@ -1452,12 +1610,14 @@
 
                     <div class="form-group">
 
-                        <label for="message">Additional Message</label>
+                        <label for="message">
+                            Additional Message
+                        </label>
 
                         <textarea
                             id="message"
                             name="message"
-                            placeholder="Tell us about your skincare concerns or enquiries..."
+                            placeholder="Tell us about your requirements or enquiries..."
                         ></textarea>
 
                     </div>
@@ -1467,10 +1627,10 @@
                         Send Enquiry
                     </button>
 
+
                     <p class="form-disclaimer">
-                        Submitting this form will open your
-                        email application with your enquiry
-                        details prepared for sending.
+                        Your enquiry will be prepared in your
+                        email application for sending.
                     </p>
 
                 </form>
@@ -1490,6 +1650,7 @@
 
             <div class="footer-grid">
 
+
                 <div>
 
                     <div class="footer-logo">
@@ -1497,9 +1658,10 @@
                     </div>
 
                     <p>
-                        Enhancing your natural beauty through
-                        personalised care. Discover a beauty
-                        experience designed around you.
+                        Your complete beauty destination.
+                        Discover personalised beauty services
+                        designed to enhance your natural
+                        confidence.
                     </p>
 
                 </div>
@@ -1517,7 +1679,7 @@
 
                         <li><a href="#services">Our Services</a></li>
 
-                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#skincare">Skincare</a></li>
 
                         <li><a href="#contact">Contact Us</a></li>
 
@@ -1546,6 +1708,7 @@
 
                 </div>
 
+
             </div>
 
 
@@ -1561,12 +1724,17 @@
     </footer>
 
 
-    <!-- CONTACT FORM FUNCTIONALITY -->
+    <!-- JAVASCRIPT -->
 
     <script>
 
+        // Automatic copyright year
+
         document.getElementById("year").textContent =
             new Date().getFullYear();
+
+
+        // Appointment enquiry form
 
         document.getElementById("bookingForm").addEventListener(
             "submit",
@@ -1574,26 +1742,50 @@
 
                 event.preventDefault();
 
-                const name = document.getElementById("name").value.trim();
-                const email = document.getElementById("email").value.trim();
-                const phone = document.getElementById("phone").value.trim();
-                const service = document.getElementById("service").value;
-                const date = document.getElementById("date").value;
-                const message = document.getElementById("message").value.trim();
+                const name =
+                    document.getElementById("name").value.trim();
+
+                const email =
+                    document.getElementById("email").value.trim();
+
+                const phone =
+                    document.getElementById("phone").value.trim();
+
+                const service =
+                    document.getElementById("service").value;
+
+                const date =
+                    document.getElementById("date").value;
+
+                const message =
+                    document.getElementById("message").value.trim();
+
 
                 const subject = encodeURIComponent(
                     "Appointment Enquiry - Elora Beauty"
                 );
 
+
                 const body = encodeURIComponent(
+
                     "New Appointment Enquiry\n\n" +
+
                     "Name: " + name + "\n" +
+
                     "Email: " + email + "\n" +
+
                     "Phone: " + (phone || "Not provided") + "\n" +
+
                     "Service: " + service + "\n" +
-                    "Preferred Date: " + (date || "Not specified") + "\n\n" +
-                    "Message:\n" + (message || "No additional message")
+
+                    "Preferred Date: " +
+                    (date || "Not specified") + "\n\n" +
+
+                    "Message:\n" +
+                    (message || "No additional message")
+
                 );
+
 
                 window.location.href =
                     "mailto:elorabeauty250@gmail.com?subject=" +
