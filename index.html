@@ -1726,75 +1726,51 @@
 
     <!-- JAVASCRIPT -->
 
-    <script>
+   
+<script>
 
-        // Automatic copyright year
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
 
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
+    document.getElementById("bookingForm").addEventListener(
+        "submit",
+        function(event) {
 
+            event.preventDefault();
 
-        // Appointment enquiry form
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const service = document.getElementById("service").value;
+            const date = document.getElementById("date").value;
+            const message = document.getElementById("message").value.trim();
 
-        document.getElementById("bookingForm").addEventListener(
-            "submit",
-            function(event) {
+            const recipient = "elorabeauty250@gmail.com";
 
-                event.preventDefault();
+            const subject = "Appointment Enquiry - Elora Beauty";
 
-                const name =
-                    document.getElementById("name").value.trim();
+            const body =
+                "New Appointment Enquiry\n\n" +
+                "Name: " + name + "\n" +
+                "Email: " + email + "\n" +
+                "Phone: " + (phone || "Not provided") + "\n" +
+                "Service: " + service + "\n" +
+                "Preferred Date: " + (date || "Not specified") + "\n\n" +
+                "Message:\n" + (message || "No additional message");
 
-                const email =
-                    document.getElementById("email").value.trim();
+            const gmailURL =
+                "https://mail.google.com/mail/?view=cm&fs=1" +
+                "&to=" + encodeURIComponent(recipient) +
+                "&su=" + encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(body);
 
-                const phone =
-                    document.getElementById("phone").value.trim();
+            window.open(gmailURL, "_blank");
 
-                const service =
-                    document.getElementById("service").value;
+        }
+    );
 
-                const date =
-                    document.getElementById("date").value;
+</script>
 
-                const message =
-                    document.getElementById("message").value.trim();
-
-
-                const subject = encodeURIComponent(
-                    "Appointment Enquiry - Elora Beauty"
-                );
-
-
-                const body = encodeURIComponent(
-
-                    "New Appointment Enquiry\n\n" +
-
-                    "Name: " + name + "\n" +
-
-                    "Email: " + email + "\n" +
-
-                    "Phone: " + (phone || "Not provided") + "\n" +
-
-                    "Service: " + service + "\n" +
-
-                    "Preferred Date: " +
-                    (date || "Not specified") + "\n\n" +
-
-                    "Message:\n" +
-                    (message || "No additional message")
-
-                );
-
-
-                window.location.href =
-                    "mailto:elorabeauty250@gmail.com?subject=" +
-                    subject + "&body=" + body;
-
-            }
-        );
-
-    </script>
 
 </body>
 </html>
